@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freedoms Tech Solutions | Modern Digital Services</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts & Font Awesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar (Flexbox) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo">
+        <i class="fa-solid fa-cube"></i> Freedoms👌Tech
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-item active">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggleBtn" class="theme-btn" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="mobileMenuBtn" class="mobile-toggle-btn" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Home / Hero -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Next-Gen Digital Solutions</span>
+          <h1>Empowering Businesses with Cutting-Edge Software</h1>
+          <p>We build responsive, user-friendly, and enterprise-grade websites and web applications tailored to scale your brand online.</p>
+          <div class="hero-btns">
+            <a href="#services" class="btn btn-primary">Explore Services</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Freedoms👌Tech Team Collaboration" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: About Us -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Freedoms👌Tech</h2>
+          <p>Learn who we are, what drives us, and our vision for the digital landscape.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="icon-wrapper"><i class="fa-solid fa-bullseye"></i></div>
+            <h3>Our Mission</h3>
+            <p>To deliver modern, accessible, and scalable digital tools that enable businesses worldwide to thrive seamlessly in the digital age.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="icon-wrapper"><i class="fa-solid fa-eye"></i></div>
+            <h3>Our Vision</h3>
+            <p>To become a leading global software provider recognized for outstanding web aesthetics, rapid deployment, and technical excellence.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="icon-wrapper"><i class="fa-solid fa-gem"></i></div>
+            <h3>Core Values</h3>
+            <p>Innovation, simplicity, accessible user interfaces, bulletproof performance, and absolute client satisfaction across every deliverable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Services & Products (CSS Grid) -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services & Solutions</h2>
+          <p>Comprehensive digital software tailored to your specific organizational needs.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Web Development" />
+            </div>
+            <div class="service-body">
+              <span class="tag">Engineering</span>
+              <h3>Custom Web Development</h3>
+              <p>Tailor-made, high-speed responsive websites built from scratch using clean HTML, modern CSS layouts, and fast JavaScript.</p>
+              <button class="btn btn-outline detail-btn" data-title="Custom Web Development" data-desc="We design and build fast, secure, and fully customized web solutions from scratch. Our websites leverage modern semantic HTML5 structure, responsive Flexbox and CSS Grid designs, dynamic JavaScript validation, and cross-device optimization to ensure superior performance across phones, tablets, and desktop computers.">Learn More</button>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="UI/UX Design" />
+            </div>
+            <div class="service-body">
+              <span class="tag">Design</span>
+              <h3>UI/UX & Mobile Design</h3>
+              <p>User-centered interfaces and mobile design strategies created to give your visitors an intuitive visual journey.</p>
+              <button class="btn btn-outline detail-btn" data-title="UI/UX & Mobile Design" data-desc="We transform complex digital product requirements into clean, elegant, and intuitive interface user experiences. Our UX team conducts user workflow mapping, interactive wireframing, high-fidelity visual prototyping, and dark/light theme systems that keep users engaged on mobile and web.">Learn More</button>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card">
+            <div class="service-img">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Cloud Deployment" />
+            </div>
+            <div class="service-body">
+              <span class="tag">Infrastructure</span>
+              <h3>Cloud Hosting & Deployment</h3>
+              <p>Streamlined cloud setup, domain connectivity, and Automated Git CI/CD deployment pipeline integrations via Netlify or Render.</p>
+              <button class="btn btn-outline detail-btn" data-title="Cloud Hosting & Deployment" data-desc="We remove the friction from web launches by handling version control setup on GitHub, automated build triggers, HTTPS security certs, custom domain integration, and global CDN distribution on free platforms like Netlify and Render.">Learn More</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Contact Us -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Contact Us</h2>
+          <p>Have a project in mind or questions about our tech? Send us a message today.</p>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h3>Get In Touch</h3>
+            <p>Our office hours are Monday through Friday, 8:00 AM – 5:00 PM.</p>
+            
+            <div class="info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email Address</strong>
+                <p>contact@Freedoms👌Tech.com</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone Number</strong>
+                <p>+234 (0) 800-Freedoms👌-TECH</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Headquarters</strong>
+                <p>Innovation Hub, Tech Park, Nigeria</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Chris Thomas" required />
+              <small class="error-text" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Chris@example.com" required />
+              <small class="error-text" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry / Consultation" required />
+              <small class="error-text" id="subjectError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project requirements..." required></textarea>
+              <small class="error-text" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (Flexbox) -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Freedoms👌 Tech Solutions. Built for New Horizon Project Assignment.</p>
+      <div class="social-links">
+        <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Popup for Service Details -->
+  <div id="serviceModal" class="modal-overlay">
+    <div class="modal-box">
+      <button id="closeModalBtn" class="close-modal">&times;</button>
+      <h3 id="modalTitle">Service Details</h3>
+      <p id="modalDescription">Detailed information about the selected service.</p>
+      <button id="modalActionBtn" class="btn btn-primary" style="margin-top: 20px;">Got It</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification Alert -->
+  <div id="toastNotification" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
